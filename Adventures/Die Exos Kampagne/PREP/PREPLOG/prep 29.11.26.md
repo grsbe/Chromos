@@ -114,7 +114,7 @@ Lethariel würde mich vernichten, stattdessen teile ich mein Wissen mit ihm und 
 Ich würde einen besseren Deal anbieten.
 - Brief an Eliander
 - Geheimnis über Oko
-- 
+- Geheimnis über Mirador, wenn die Zeit gekommen 
 
 ---
 ## Hag Game
@@ -184,6 +184,8 @@ Bestimmte Erinnerung
 Der Kampf
 
 Design Space:
+
+
 Gertrude: Full Nahkampf Monster, bewegt sich in einer linie in einem rush, makiert gegner am ende ihres Zuges auf den sie sich stürzt und ihn verflucht. Versteckt sich in den Schatten
 Hat zwei activations in der Zugleiste
 Called nach dem Mottenbär
