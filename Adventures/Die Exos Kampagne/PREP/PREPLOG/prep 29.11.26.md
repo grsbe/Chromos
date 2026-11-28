@@ -23,14 +23,24 @@ Das Team will die beiden Kinder die im Käfig mit den Kätzchen spielen von den 
 
 
 Die düstere Hütte wird erhellt von einem Großen Feuer unter dem großen Kessel in der Mitte der runden Hütte. 
-An der hinteren Wand findet sich ein Käfig mit zwei Mädchen drin, glockenperlen lachen erfüllt den Raum während sie auf einer wolldecke mit zwei Kätzchen spielen.
-
-Die beiden Kinder: 
-Nessa
-Elsie
+An der hinteren Wand findet sich ein Käfig mit zwei Mädchen drin, glockenperlen lachen erfüllt den Raum während sie auf einer weichen wolldecke mit zwei Kätzchen spielen.
+Kronleuchter
 
 Andere Interactibles:
-Der Schrank: Trophäen
+- Der Schrank: Trophäen
+- Das Scrying orb von Mirador
+- Das Hexenauge des Coven im kronleuchter
+- Ein magisches Vertragsbuch, unleserlich in fae geschrieben
+- drei Schaukelstuhle mit strickmaterial aus komischen haar stoff
+- Puppen oben auf dem Schrank
+- Spiegel mit Tuch, zeigt die wahre Gestalt von allen (Oko als Kind)
+
+
+Die beiden Kinder: 
+Nessa - Schwester von Oko?
+Elsie - Geldars Nichte
+
+
 
 
 Ein Scrying Orb 
@@ -40,7 +50,8 @@ Ein Scrying Orb
 Die Party geht auf den Deal ein
 
 Die Party geht den Deal nur mit Portia ein 
-fängt einen Kampf an, mit 
+
+Die Party fängt einfach so einen Kampf an, (das wird sehr schwer)
 
 
 
@@ -76,6 +87,94 @@ Sie spürt welche Worte scherzen verursachen könnten oder unsicherheit ohne das
 
 Sie hat oko damals zu Mirador vor einem Jahr geschleust
 
+Ihr tut es etwas leid dass sie Freddy verflucht hat, und frägt ihn ob er ihre Träume appreciated hat
+Bietet die Oko lore an für den Brief und 
+
+Ziele: 
+Will einen Brief an
+Will die dunkelsten Geheimnisse von Leuten herausfinden
+Will das cat mehr macht sammeln can in dem sie Gegenstände von emotionaler Bedeutung ihrem Daimon opfert
+Will Brief an Eliander der ihm Hinweis auf illegalen Besitz von dem Dude der Geldar untersteht von dem verfluchten Haus bringt, dafür unterstützt die die Truppe. Sie will außerdem die Seele der anderen beiden Hexen einfangen.
+
+
+---
+
+Szene mit Freddy
+
+Sie holt ihn in die Traumwelt, über die Puppe und spricht mit ihm
+
+die beiden augen müssen 
+
+
+
+---
+## Hag Game
+
+Hag items
+
+https://www.reddit.com/r/d100/comments/ho10cp/lets_complete_d100_items_in_a_hags_hut/
+
+Die 3 Hags
+
+We can play a little game. You can choose- something to be given to you, you give something, or have something taken from you. Then, I’ll reveal what it is. And if you don’t like it, you can change to another! If all of you do that, I will give you the child
+
+
+**YOU — the errand** (d10)
+
+Du gibst den Brief an Eliander, ohne reinzuschauen und ohne dass er es weiß
+Du gibst Narnia diesen Dolch. In ihr Herz
+Du gibst diesen Kristall an einen Fischer am Hafen mit flammendem rotem haar
+Du gibst diese Locke an Alena
+Du gibst mir eine angenehme Unterkunft wenn ich Corbeau besuche
+Du gibst mir einen Kuss auf die Stirn
+Du gibst Allie diesen Ring, ohne dass sie es weiß
+DU gibst mir eine einstündige Massage
+Du gibst Geldar diesen Apfel
+Du gibst dem nächsten Bettler all dein Geld das du gerade besitzt
+
+**GIVE — the gift** (d10)
+
+Bekommst ein magisches Auge von mir
+Einen Traum von mir, jeden Monat einmal
+Einen Freund fürs leben, ein Imp der sich über dich lustig macht
+Eine Erinnerung deiner Wahl zurück
+Diesen magischen ring
+A love of books — you cannot resist reading anything put in front of you. _(Pair with #4 above and watch the table's faces.)_
+Eine Antwort auf eine Frage deiner Wahl
+Dicke Haut
+Ein schreckliches Aussehen
+Unbändigen Mut
+One true dream a year, among a great many false ones, unlabelled.
+
+**TAKE — the price** (d10)
+
+Frosch
+Deine Magie
+Dein Schwert
+Deinen Geruchssinn
+Deinen letzten Atemzug
+Reflection
+Dein Lachen
+Dein Blut, jeden Neumond
+Deine spitze Zunge
+Deine Erinnerungen deiner Kindheit
+Your ability to kill. Enemies that should die drop to 1 hp instead.
+1. Your last breath. Disadvantage on death saves. _(Softer than two-strikes and still terrifying.)_
+A fingernail. The whole thing. Now, at the table, in front of everyone.
+Your shadow — which is hers now, and goes where she sends it.
+Bestimmte Erinnerung
+2. The face of someone you loved. You keep every feeling; you lose the face and the name.
+3. Your laughter. The sound of it, specifically. You can still find things funny.
+4. Seven years, taken off the back end where you can't check the balance.
+5. A pint of blood now, and a pint every new moon, however far away you are.
+6. Your apology. You may never again say sorry and be believed.
+
+
+---
+
+Der Kampf
+
+
 
 ---
 
@@ -83,6 +182,7 @@ Sie hat oko damals zu Mirador vor einem Jahr geschleust
 Rückkehr
 
 Falls Kampf: Miguel rennt weg oder ist unsicher. Ist vllt sogar gezwungen sich vor einen Angriff zu werfen
+Er versucht wegzulaufen bevor er seine Verkleidung verliert
 
 Im wald:
 
