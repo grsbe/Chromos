@@ -103,7 +103,8 @@ Szene mit Freddy
 
 Sie holt ihn in die Traumwelt, über die Puppe und spricht mit ihm
 
-die beiden augen müssen 
+die beiden augen müssen weg
+wenn ihr die Kinder retten wollt müsst ihr die Kätzchen von den Kindern weg bekommen
 
 
 
@@ -174,6 +175,20 @@ Bestimmte Erinnerung
 
 Der Kampf
 
+Design Space:
+Gertrude: Full Nahkampf Monster, bewegt sich in einer linie in einem rush, makiert gegner am ende ihres Zuges auf den sie sich stürzt und ihn verflucht. Versteckt sich in den Schatten
+Hat zwei activations in der Zugleiste
+Called nach dem Mottenbär
+
+Hildegaart: Bei weitem die Stärkste
+Greift mit starken Spells aus der Ferne an. Kontrolliert Wildtiere
+Süße tiere wie hasen und raben und co kommen und verteidigen sie
+Die beiden Kätzchen werden zu Tigern
+Reh, Wildschwein, Affe, Zwei Wölfe
+Der Mottenbär
+
+Portia:
+Debuffed gegner, legt sie schlafen, taucht aus der etherial plane hinter leute auf um sie zu sneak attacken, debuffing angriffs zauber
 
 
 ---
