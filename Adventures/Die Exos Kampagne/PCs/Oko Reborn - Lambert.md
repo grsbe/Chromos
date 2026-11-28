@@ -1,6 +1,6 @@
 
 Z'arkann war der actual original elf
-Lebt in Vanis
+Lebt in Vanis und ist ein Vanis Kultist und Dunkelalf
 
  hat Lambert geschaffen als Kopie um sich vor dem Tod zu bewahren.
  Er hat Kopien von sich überall in Exos verteilt im Falle seines Todes
