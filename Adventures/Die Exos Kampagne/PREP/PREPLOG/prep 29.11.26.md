@@ -102,11 +102,19 @@ Will Brief an Eliander der ihm Hinweis auf illegalen Besitz von dem Dude der Gel
 Szene mit Freddy
 
 Sie holt ihn in die Traumwelt, über die Puppe und spricht mit ihm
-
 die beiden augen müssen weg
 wenn ihr die Kinder retten wollt müsst ihr die Kätzchen von den Kindern weg bekommen
 
+Sie bietet an der Truppe zu helfen, die anderen beiden Hags umzubringen
 
+Sie ist obsessed mit Wissen und Drama Magie. Eines Tages wurde sie von Lethariel aufgesucht. In form einer Spinne. Sie bot mir einen Deal an. Teile mein Wissen. Bewahre es 
+Ich kenne Geheimnisse über diese Welt und wie sie begann, dir würden die Haare zu berge stehen.
+Lethariel würde mich vernichten, stattdessen teile ich mein Wissen mit ihm und er mit mir. Ich darf allerdings niemanden mehr verletzen, physisch zumindest. 
+
+Ich würde einen besseren Deal anbieten.
+- Brief an Eliander
+- Geheimnis über Oko
+- 
 
 ---
 ## Hag Game
@@ -188,7 +196,7 @@ Reh, Wildschwein, Affe, Zwei Wölfe
 Der Mottenbär
 
 Portia:
-Debuffed gegner, legt sie schlafen, taucht aus der etherial plane hinter leute auf um sie zu sneak attacken, debuffing angriffs zauber
+Debuffed gegner, legt sie schlafen, taucht aus der etherial plane hinter leute auf um einen bann auf sie zu legen. Aber fügt nie Schaden zu, nur über illusionen und psychischen schaden macht sie schaden.
 
 
 ---
