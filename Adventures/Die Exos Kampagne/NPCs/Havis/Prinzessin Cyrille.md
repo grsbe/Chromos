@@ -1,14 +1,23 @@
 
-Sie hat ein Spiegelartefakt als Amulett, dass versucht sie zu übernehmen. Ihre Magie bewahrt
+Sie hat ein Spiegelartefakt als Amulett
 
 Das Artefakt dämmt ihre Magie indirekt, da sie konstant magische Energie aufbraucht um sie vor den Effekten des Amuletts zu schützen.
 
-Sie trägt einen hochrangigen Ifriten in sich, der Zerstörung und Chaos will
+Sie trägt einen hochrangigen Ifriten namens Zariel in sich, der Zerstörung und Chaos will.
+Zariel wird sie übernehmen sollte sie geknockouted werden.
+
+Sie hatte vor 5 Jahren als sie das Artefakt berührte das erste mal eine Vision, die sie im prinzip vergessen hat.
+
+Die
 
 
-
-Sie hatte vor 5 Jahren als sie das Artefakt berührte das erste mal eine Vision
-
+Zauber die sie zur Verfügung hat:
+Produce Flame
+2 Burning hands
+2 Aganazzars Schocher
+1 Ashardalors Stride
+1 Misty step
+1 Detonate mit 4d10
 
 
 |d20 Roll|Effect Name|Dangerous & Explody Effect|
@@ -22,3 +31,56 @@ Sie hatte vor 5 Jahren als sie das Artefakt berührte das erste mal eine Vision
 |**15–17**|**Blinding Flash**|A blinding magnesium-white flare erupts from your hands. You and all creatures looking at you within 30 feet are **permanently blinded** until cured by a _Lesser Restoration_ spell or higher.|
 |**18–19**|**Thermal Vacuum**|The fire suddenly sucks all the oxygen out of the room before exploding outward. All creatures within 15 feet are pulled 10 feet toward you, **suffocating** (cannot breathe or speak) until the end of their next turn, right before a sonic boom deals **2d6 thunder damage**.|
 |**20**|**Unstable Overcharge**|The spell doesn't fire, but the energy is trapped. Your hands glow white-hot. At the start of your next turn, you **must** use your action to cast a fire spell, or the energy explodes inside you, dealing **4d6 fire damage** to you automatically.|
+
+
+
+
+
+## Zariel
+
+_Großer Elementar (Ifrit), chaotisch böse_
+
+---
+
+**Rüstungsklasse** 17 (natürliche Rüstung)  
+**Trefferpunkte** 230 (20W10 + 120)  
+**Bewegungsrate** 12 m, Fliegen 18 m (Schweben)
+
+|STÄ|GES|KON|INT|WEI|CHA|
+|---|---|---|---|---|---|
+|22 (+6)|16 (+3)|22 (+6)|14 (+2)|12 (+1)|20 (+5)|
+
+**Rettungswürfe** GES +7, KON +10, CHA +9  
+**Fertigkeiten** Einschüchtern +9, Wahrnehmung +5  
+**Schadensimmunitäten** Feuer, Gift  
+**Zustandsimmunitäten** Vergiftet  
+**Sinne** Dunkelsicht 36 m, passive Wahrnehmung 15  
+**Sprachen** Gemeinsprache, Ignal  
+**Herausforderungsgrad** 12 (8.400 EP)
+
+---
+
+#### Merkmale
+
+**Brennender Körper.** Wer Zariel berührt oder ihn aus bis zu 1,5 m Entfernung mit einem Nahkampfangriff trifft, erleidet 7 (2W6) Feuerschaden.
+
+**Woge des Chaos.** Zu Beginn jedes seiner Züge würfelt Zariel einen W6:
+
+1. **Flammenausbruch:** Jede Kreatur im Umkreis von 3 m muss einen GES-Rettungswurf gegen SG 17 schaffen. Bei einem Fehlschlag erleidet sie 10 (3W6) Feuerschaden.
+2. **Funkensprung:** Zariel teleportiert sich bis zu 9 m weit an einen freien Ort, den er sehen kann.
+3. **Glutboden:** Bis zum Beginn seines nächsten Zuges ist der Boden im Umkreis von 6 m schwieriges Gelände.
+4. **Flackern:** Bis zu seinem nächsten Zug ist Zariel verwundbar gegen Kälteschaden.
+5. **Aufflammen:** Zariel erhält 20 temporäre Trefferpunkte.
+6. **Weißglut:** Seine Angriffe verursachen in diesem Zug zusätzlich 7 (2W6) Feuerschaden.
+
+---
+
+#### Aktionen
+
+**Mehrfachangriff.** Zariel macht zwei Angriffe mit der Glutfaust und einen mit der Chaosflamme.
+
+**Glutfaust.** _Nahkampfwaffenangriff:_ +10 auf Treffer, Reichweite 3 m, ein Ziel. _Treffer:_ 15 (2W8 + 6) Wuchtschaden plus 10 (3W6) Feuerschaden.
+
+**Chaosflamme.** _Fernkampfzauberangriff:_ +9 auf Treffer, Reichweite 36 m, ein Ziel. _Treffer:_ 22 (4W10) Feuerschaden. Brennbare Gegenstände, die das Ziel nicht trägt oder hält, fangen Feuer.
+
+**Zerstörungswelle (Aufladung 5–6).** Zariel explodiert in einer Feuersäule. Jede Kreatur im Umkreis von 6 m muss einen GES-Rettungswurf gegen SG 18 ablegen. Bei einem Fehlschlag erleidet sie 35 (10W6) Feuerschaden, bei einem Erfolg die Hälfte. Holzwände, Möbel und Ähnliches in diesem Bereich gehen in Flammen auf.

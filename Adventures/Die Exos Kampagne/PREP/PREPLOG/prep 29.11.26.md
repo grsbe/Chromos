@@ -20,3 +20,58 @@ Das Team will die beiden Kinder die im Käfig mit den Kätzchen spielen von den 
 
 ---
 ## Hag Encounter
+
+
+Die düstere Hütte wird erhellt von einem Großen Feuer unter dem großen Kessel in der Mitte der runden Hütte. 
+An der hinteren Wand findet sich ein Käfig mit zwei Mädchen drin, glockenperlen lachen erfüllt den Raum während sie auf einer wolldecke mit zwei Kätzchen spielen.
+
+Andere Interactibles:
+Der Schrank: Trophäen
+
+
+Ein Scrying Orb 
+
+#### Mögliche Szenarien:
+
+Die Party geht auf den Deal ein
+
+Die Party fängt einen Kampf an, mit 
+
+
+
+---
+
+## Die Hags
+
+### Gertrude - Power
+Schrumpelig, alt, weißes Haar
+Alte überriechende Klamotten
+Kehlige Stimme, will Macht um jeden Preis
+Absorbiert Gegner
+
+### Hildegaart - Respekt und Manieren
+Blond, blauäugig, wunderhübsch.
+Trägt ein schillerndes Rebenbogenfarbiges
+Schätzelein, schrill hohe stimme, bestimmend aber nett, Umbridge manieren
+
+Kann Tiere Kommandieren
+
+Grund für Kind: 
+Erzählt von falscher Geschichte
+
+
+### Portia - Wissen und Drama
+Weiße Haare, Bobcut, spitze Zähne, dunkel häutig
+Schlichtes weißes Gewand
+Dürre statur, weiche langsame rauschige Stimme, salivating
+
+
+
+
+
+
+
+---
+
+
+Am Ende 

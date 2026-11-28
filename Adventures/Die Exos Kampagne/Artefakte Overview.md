@@ -6,10 +6,10 @@ Liste und wo
 2 Ahnenhöhle, hat die Party
 3 Cyrilles, bei cyrille, kommt aus Tailenis
 4 Mirador, in Miradors Burg, trägt er bei sich
-5 Narnia, die Gezeitenrufer
+5 Narnia, die Gezeitenrufer -> Wird von Allie gekillt, hat dann Allie die einen Tip bekommen hatte
 6 Das Geisterschiff trägt eins
-7 Sahuaginboss hat eins
-8 Arkyron hat eins, in Corbeau?
+7 Sahuaginboss hat eins, von der Reptilprinzessin
+8 Arkyron hat eins, in Corbeau? (Legt es unters Kissen von )
 9 Das Badehaus
 
 
