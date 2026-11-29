@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Adventures/Enemy Statblocks/Mothbear.md",
+                "file": "Adventures/Die Exos Kampagne/PREP/ORTE/Düsterwald.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Mothbear"
+              "title": "Düsterwald"
             }
           },
           {
@@ -108,7 +108,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 354.5
+    "width": 450.8333435058594
   },
   "right": {
     "id": "5974fc7ffe9d18dc",
@@ -202,7 +202,16 @@
   },
   "active": "096dbdbed97371b6",
   "lastOpenFiles": [
+    "Adventures/Die Exos Kampagne/PREP/PREPLOG/Die Hütte im Sumpf Kampf Encounter.md",
+    "Adventures/Die Exos Kampagne/PREP/STATBLOCKS/Mottenbär.md",
+    "Adventures/Die Exos Kampagne/PREP/STATBLOCKS",
+    "Adventures/Die Exos Kampagne/PREP/PREPLOG/Unbenannt.md",
+    "Adventures/Die Exos Kampagne/NPCs/Havis/Prinzessin Cyrille.md",
+    "Adventures/Die Exos Kampagne/PREP/STATBLOCKS/Portia, die Abtrünnige (CR 4, Verbündete).md",
+    "Adventures/Die Exos Kampagne/PREP/STATBLOCKS/Hildegaart, die Herrin der Tiere (CR 5, mit Lair CR 6).md",
+    "Adventures/Die Exos Kampagne/PREP/STATBLOCKS/Gertrude, die Schattenmutter (CR 5).md",
     "Adventures/Die Exos Kampagne/PREP/PREPLOG/prep 29.11.26.md",
+    "Adventures/Enemy Statblocks/Mothbear.md",
     "Adventures/Die Exos Kampagne/PCs/Erolith Highelf Cleric Trickster- Freddy.md",
     "Adventures/Die Exos Kampagne/Abenteuerstränge/Abenteuer 4a - Das Dreadwood.md",
     "Adventures/Die Exos Kampagne/PREP/PREPLOG/log 29.11.26.md",
@@ -210,7 +219,6 @@
     "Adventures/Die Exos Kampagne/PREP/offene Ideen.md",
     "Adventures/Die Exos Kampagne/PREP/NPCs/Cat.md",
     "Adventures/Die Exos Kampagne/PREP/ORTE/Düsterwald.md",
-    "Adventures/Die Exos Kampagne/NPCs/Havis/Prinzessin Cyrille.md",
     "Adventures/Die Exos Kampagne/Artefakte Overview.md",
     "Adventures/Die Exos Kampagne/PREP/NPCs/Miguel.md",
     "Adventures/Die Exos Kampagne/PREP/NPCs/Allie.md",
@@ -223,17 +231,9 @@
     "Adventures/Die Exos Kampagne/PREP/NPCs",
     "Adventures/Die Exos Kampagne/PREP/PREPLOG",
     "Adventures/Die Exos Kampagne/PREP/ORTE",
-    "Adventures/Die Exos Kampagne/Ideen.md",
     "Adventures/Die Exos Kampagne/PREP",
-    "RandomStuff/Story Ideen.md",
-    "Taijima/Stats.md",
-    "Taijima/SpellsOrSkills.md",
-    "Taijima/Klassenübersicht.md",
-    "Adventures/Die Exos Kampagne/Flufftext/Corbeau.md",
     "Adventures/Die Exos Kampagne/Locations",
     "Unbenannt",
-    "Adventures/Enemy Statblocks/Mothbear.md",
-    "Adventures/Enemy Statblocks/Hags.md",
     "Pics/cb7c8615-f866-45a8-b007-883339deee5e.png",
     "Pics/aaaa0fa4-5773-4b9c-bd28-2ea872201dd5.png",
     "Pics/69db5409-413a-421a-927b-aabfc76e3854.png",
@@ -244,7 +244,6 @@
     "Adventures/Die Exos Kampagne/NPCs/Corbeau vor 1000 Jahren",
     "Adventures/Die Exos Kampagne/NPCs/Lazarus or Remaros",
     "Adventures/Die Exos Kampagne/Maps/Drawing 2026-01-13 13.24.15.excalidraw.svg",
-    "Adventures/Die Exos Kampagne/Flufftext",
     "Yllmagnalia/Exos/Exoskarte.excalidraw.svg",
     "Yllmagnalia/Magnialia.excalidraw.svg",
     "Adventures/Die Exos Kampagne/Maps/Elianos.svg",

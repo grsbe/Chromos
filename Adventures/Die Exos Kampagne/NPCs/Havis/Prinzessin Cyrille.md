@@ -8,7 +8,6 @@ Zariel wird sie übernehmen sollte sie geknockouted werden.
 
 Sie hatte vor 5 Jahren als sie das Artefakt berührte das erste mal eine Vision, die sie im prinzip vergessen hat.
 
-Die
 
 
 Zauber die sie zur Verfügung hat:
@@ -18,6 +17,32 @@ Produce Flame
 1 Ashardalors Stride
 1 Misty step
 1 Detonate mit 4d10
+
+
+### Feuermagier (optional, CR 3)
+
+Falls dein Feuermagier noch keinen Block hat: Dieser hier ist bewusst bei CR 3 gehalten, damit er nicht stärker ist als die Spieler. Jeder seiner Zauber erzeugt kurz _bright light_. Deshalb weiß der Mottenbär immer, wo er steht.
+
+_Medium humanoid, any alignment_
+
+**Armor Class** 12 (15 with _mage armor_) · **Hit Points** 49 (9d8 + 9) · **Speed** 30 ft.
+
+|   |   |   |   |   |   |
+|---|---|---|---|---|---|
+|STR|DEX|CON|INT|WIS|CHA|
+|9 (−1)|14 (+2)|12 (+1)|17 (+3)|12 (+1)|11 (+0)|
+
+**Saving Throws** Int +5, Wis +3 · **Skills** Arcana +5 · **Senses** passive Perception 11 · **Challenge** 3 (700 XP) · **Proficiency Bonus** +2
+
+**Spellcasting.** Spellcasting ability Intelligence (spell save DC 13, +5 to hit with spell attacks).
+
+- At will: _fire bolt_ (2d10), _light_, _produce flame_
+- 3/day: _shield_
+- 2/day each: _burning hands_ (3d6), _scorching ray_
+- 1/day: _fireball_
+
+**Flame-Touched.** The mage has resistance to fire damage.
+
 
 
 |d20 Roll|Effect Name|Dangerous & Explody Effect|

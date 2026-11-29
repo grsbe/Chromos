@@ -200,6 +200,7 @@ Der Mottenbär
 Portia:
 Debuffed gegner, legt sie schlafen, taucht aus der etherial plane hinter leute auf um einen bann auf sie zu legen. Aber fügt nie Schaden zu, nur über illusionen und psychischen schaden macht sie schaden.
 
+[[Die Hütte im Sumpf Kampf Encounter]]
 
 ---
 
