@@ -1,16 +1,19 @@
 
 ## Minis
-3 Hags
-Reh, Affe, 2 Wölfe, wildschwein, 6 kleintiere
-2 tiger
+3 Hags c
+katze/badger, Affe, 
+2 Wölfe, 
+wildschwein, 
+6 kleintiere
+2 tiger c
 
-Mottenbär
+Mottenbär c
 
 2 kinder
-1 scrying auge
+1 scrying auge c
 
-Miguel
-Cyrille
+Miguel c
+Cyrille c
 
 
 Cauldron
