@@ -1,4 +1,12 @@
 
+Miradors Daimonen
+Link - Out of action, respawned bei Mirador - Vision
+Zevlor - Beim Sahuagin - 
+Grim - Bei Geldar - Willen Dominanz
+Bonnie - Bei Mirador selbst - Zerschneiden
+Beleren - Fusion
+
+
 Lazaros war und ist ein Gott des Stolzes. Überallem liebt er das Gefühl der Überlegenheit. Der Unterdrückung. Des letzten Aufbäumen, wenn alles verloren scheint. Er liebt die Perfektion, das Drama, die Gefühle. Die Verzweiflung. 
 
 Erst trieb er seine Alfen zur Perfektion. Erschaffe das perfekte Haus. Perfekte Kunst. Perfekte Waffen. Perfekte Hallen über die er stolz sein konnte. Doch es ging immer noch besser. Perfekte Magie. Er war eine Naturkraft. Er dachte nicht nach, er war schlichtweg überlegen. In ihm lag eine Leere die kein Alf auszufüllen vermochte.

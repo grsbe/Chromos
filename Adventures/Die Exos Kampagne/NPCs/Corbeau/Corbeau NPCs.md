@@ -6,7 +6,7 @@ Alena hält sich mit Schmugglerei und Konnections über wasser und beschützt di
 - Alena: Rendezvous (am nächsten Tag) Sie will flirten, sie will aber vorallem dass die Truppe nach zwei Kindern (Nessa, Brann, ELsie) ausschau halten die seit 3 Tagen verschwunden sind. (Mutprobe um am Wasserfall zu springen abends, dann ein glitzern im Wald und in den Wald rein.
 
 #### Viola
-Betet auch 
+Betet auch Lethariel an
  
 #### Cat
 
