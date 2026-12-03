@@ -15,13 +15,17 @@ narnias tod und indizien auf allice, plus die shards
 civil war geldar und eliander
 das schiff
 das badehaus
+Eisenberg
+
+Lenis vater
+situation in der Stadt
+
 
 ideen:
 irgendwie die party auf die restlichen shards aufmerksam machen
 
 Nach Kampf:
 Brief von Portia
-
 
 wen zurück:
 Narnia von allie ermordet
