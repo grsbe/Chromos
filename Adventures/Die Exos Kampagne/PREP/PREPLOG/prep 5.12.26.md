@@ -3,6 +3,7 @@ der scrying orb taucht im fight auf
 level up
 mach portia mehr beschützend
 
+cyrille setzt das Haus in brand
 
 things to prep: 
 die zwergen mine
