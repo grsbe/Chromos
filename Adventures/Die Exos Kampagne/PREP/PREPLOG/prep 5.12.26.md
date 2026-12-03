@@ -5,6 +5,10 @@ mach portia mehr beschützend
 
 cyrille setzt das Haus in brand
 
+Miguel rennt weg oder ist unsicher. Ist vllt sogar gezwungen sich vor einen Angriff zu werfen
+Er versucht wegzulaufen bevor er seine Verkleidung verliert
+
+
 things to prep: 
 die zwergen mine
 narnias tod und indizien auf allice, plus die shards
@@ -14,3 +18,24 @@ das badehaus
 
 ideen:
 irgendwie die party auf die restlichen shards aufmerksam machen
+
+Nach Kampf:
+Brief von Portia
+
+
+wen zurück:
+Narnia von allie ermordet
+Aufruhr, Narnia wurde ermordet
+-npcs willhelm, cat, der dude der weg gelaufen ist
+-die leiche, wie sie gestorben ist (infernal?)
+
+Hat die party irgend etwas verdächtiges gesehen?
+-> Cat
+Andere Verdächtige
+Das Remaros Relikt ist auch weg
+Brotkrumen die zu Allie führen könnten..
+
+Geldar vs Elliander 
+
+
+Portia findet 
