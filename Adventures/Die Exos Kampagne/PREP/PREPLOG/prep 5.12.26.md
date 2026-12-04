@@ -1,7 +1,7 @@
 
 der scrying orb taucht im fight auf
 level up
-mach portia mehr beschützend
+mach portia mehr beschützend -> gib portia healing word
 
 cyrille setzt das Haus in brand
 
