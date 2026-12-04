@@ -23,6 +23,7 @@ situation in der Stadt
 
 ideen:
 irgendwie die party auf die restlichen shards aufmerksam machen
+-> Cyrille spürt die anderen shards?
 
 Nach Kampf:
 Brief von Portia
