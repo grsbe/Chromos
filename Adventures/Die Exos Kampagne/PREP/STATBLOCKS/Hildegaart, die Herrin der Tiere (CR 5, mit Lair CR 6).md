@@ -52,6 +52,8 @@ _Medium fey (hag), neutral evil_
 
 **Grasping Mire (Recharge 5–6).** The ground in a 20-ft.-radius circle centered on a point Hildegaart can see within 120 ft. turns into sucking bog. It is difficult terrain for 1 minute. Each creature in the area when it appears must make a DC 15 Strength saving throw. On a failed save, it takes 10 (3d6) bludgeoning damage and is restrained (escape DC 15). On a success, it takes half as much damage and isn't restrained.
 
+**Call of the Mothbear (1/Day).** Gertrude shrieks a call heard a mile away. At the start of the next round, the mothbear arrives from the darkness at the edge of the island, at least 20 ft. up, and rolls its own initiative. On its first turn it can use Crushing Dive with the hidden bonus. If Gertrude drops below half her hit points before using this action, she uses it immediately without spending an action.
+
 ### Bonus Actions
 
 **Command the Wild.** One beast Hildegaart controls that she can see within 120 ft. uses its reaction to move up to half its speed and make one weapon attack.
