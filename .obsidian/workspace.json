@@ -22,17 +22,31 @@
             }
           },
           {
+            "id": "8cc3b3229e3d8547",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Adventures/Die Exos Kampagne/NPCs/Corbeau/Gezeitenrufer.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Gezeitenrufer"
+            }
+          },
+          {
             "id": "7965dbaa23147be6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Adventures/Die Exos Kampagne/PREP/PREPLOG/log 26-12-5.md",
+                "file": "Adventures/Die Exos Kampagne/Abenteuerstränge/Abenteuer 4a - Das Dreadwood.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "log 26-12-5"
+              "title": "Abenteuer 4a - Das Dreadwood"
             }
           },
           {
@@ -63,8 +77,7 @@
               "title": "Corbeau NPCs"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -215,9 +228,14 @@
       "bases:Neue Base erstellen": false
     }
   },
-  "active": "7965dbaa23147be6",
+  "active": "284d821086c3c78e",
   "lastOpenFiles": [
+    "Adventures/Die Exos Kampagne/NPCs/Corbeau/Gezeitenrufer.md",
     "Adventures/Die Exos Kampagne/PREP/PREPLOG/prep 26-12-5.md",
+    "Adventures/Die Exos Kampagne/Abenteuerstränge/Abenteuer 3b.1 Random Bullshit go.md",
+    "Adventures/Die Exos Kampagne/Abenteuerstränge/Abenteuer 3c - Infiltatrion der Sahuaguin, Bekämpfung der Basis.md",
+    "Adventures/Die Exos Kampagne/Abenteuerstränge/Abenteuer 4a - Das Dreadwood.md",
+    "Adventures/Die Exos Kampagne/PREP/PREPLOG/log 26-12-5.md",
     "Adventures/Die Exos Kampagne/NPCs/Corbeau/Corbeau NPCs.md",
     "Adventures/Die Exos Kampagne/PREP/PREPLOG/prep 26-11-29.md",
     "Adventures/Die Exos Kampagne/NPCs/Corbeau/Council NPCs.md",
@@ -226,7 +244,6 @@
     "Adventures/Items/Useless magical spells.md",
     "Adventures/Items/Tables.md",
     "Adventures/Die Exos Kampagne/Artefakte Overview.md",
-    "Adventures/Die Exos Kampagne/PREP/PREPLOG/log 26-12-5.md",
     "Adventures/Die Exos Kampagne/PREP/PREPLOG/Die Hütte im Sumpf Kampf Encounter.md",
     "Adventures/Die Exos Kampagne/PREP/NPCs/Miguel.md",
     "Adventures/Die Exos Kampagne/PCs/Nymeria Mensch Monk - Leni.md",
@@ -239,12 +256,8 @@
     "Adventures/Die Exos Kampagne/PREP/STATBLOCKS/Gertrude, die Schattenmutter (CR 5).md",
     "conflict-files-obsidian-git.md",
     "Adventures/Die Exos Kampagne/PREP/ORTE/Zwergen Mine.md",
-    "Adventures/Die Exos Kampagne/PREP/NPCs/Herbert die Katze.md",
-    "Adventures/Die Exos Kampagne/NPCs/Corbeau/Unbenannt.md",
     "Adventures/Die Exos Kampagne/Maps/IMG_1015.png",
     "Adventures/Die Exos Kampagne/Maps/IMG_1014.png",
-    "Adventures/Die Exos Kampagne/PREP/PREPLOG/prep 29.11.26.md",
-    "Adventures/Die Exos Kampagne/Abenteuerstränge/Abenteuer 4a - Das Dreadwood.md",
     "Adventures/Die Exos Kampagne/PREP/STATBLOCKS",
     "Adventures/Die Exos Kampagne/PREP/PREPLOG",
     "Adventures/Die Exos Kampagne/PREP/ORTE",
