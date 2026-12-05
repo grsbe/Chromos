@@ -20,6 +20,7 @@ Mann ist im Tempel aufgewachsen und war Händler
 Das Tuch in das baby eingewickelt war hatte das alte Logo
 
 Was ist passiert?
+Mutter: 
 Vater: Norion
 vor zwanzig Jahren wurde die Prophezeihung nach dem Magischen Kind ausgesprochen dass in der Lage sein soll die Berge zu erklimmen und aufzusteigen um den Sturm aufzuhalten.
 Nymeria war an jenem Tag geboren.
