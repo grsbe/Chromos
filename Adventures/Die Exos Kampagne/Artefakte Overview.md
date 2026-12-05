@@ -9,8 +9,7 @@ x3 Cyrilles, bei cyrille, kommt aus Tailenis
 5 Narnia, die Gezeitenrufer -> Wird von Allie gekillt, hat dann Allie die einen Tip bekommen hatte
 6 Das Geisterschiff trägt eins
 7 Sahuaginboss hat eins, von der Reptilprinzessin
-8 Arkyron hat eins, in Corbeau? (Legt es unters Kissen von )
-9  Zwergenmine 
+8  Zwergenmine 
 
 
 
