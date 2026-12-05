@@ -2,15 +2,15 @@
 Effekt, Dinge die man sich continuirlich wünscht gehen halbwegs in erfüllung solange man sie bei sich trägt
 
 Liste und wo
-1 Elianos unter wasser, hat die Party
-2 Ahnenhöhle, hat die Party
-3 Cyrilles, bei cyrille, kommt aus Tailenis
-4 Mirador, in Miradors Burg, trägt er bei sich
+x1 Elianos unter wasser, hat die Party
+x2 Ahnenhöhle, hat die Party
+x3 Cyrilles, bei cyrille, kommt aus Tailenis
+4 Mirador, in Miradors Burg, trägt er bei sich, hat er aus der Mine mitgenommen
 5 Narnia, die Gezeitenrufer -> Wird von Allie gekillt, hat dann Allie die einen Tip bekommen hatte
 6 Das Geisterschiff trägt eins
 7 Sahuaginboss hat eins, von der Reptilprinzessin
 8 Arkyron hat eins, in Corbeau? (Legt es unters Kissen von )
-9 Das Badehaus
+9  Zwergenmine 
 
 
 

@@ -12,7 +12,7 @@ Betet auch Lethariel an
 
 
 
-#### Grimosh Schmied
+Grimosh Schmied
 
 Alice Peck Anitiquaritäten
 
@@ -28,6 +28,11 @@ Weiser dad Ork
 #### Keledek der sturmgraue, magier im Dorf
 Pet Fee name Shaba
 Hat geheimversteck zu diesem einem Turm über den er schmuggelt
+
+
+Tarek - Kerens Kumpel
+
+
 
 ---
 Stadtmitte
