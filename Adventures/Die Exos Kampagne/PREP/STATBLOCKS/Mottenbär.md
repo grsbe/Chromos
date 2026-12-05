@@ -1,6 +1,6 @@
 _Large monstrosity, neutral evil_
 **Armor Class** 12 (natural armor)
-**Hit Points** 102 (12d10 + 36)
+**Hit Points** 80 (12d10 + 36)
 **Speed** 40 ft., climb 20 ft., fly 40 ft.
 
 |   |   |   |   |   |   |
