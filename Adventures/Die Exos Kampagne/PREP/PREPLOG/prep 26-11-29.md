@@ -37,8 +37,8 @@ Andere Interactibles:
 
 
 Die beiden Kinder: 
-Nessa - Schwester von Oko?
-Elsie - Geldars Nichte
+Nessa - Geldars Nichten
+Elsie - Geldars Nichte, Vater Sievert, Marie
 
 
 

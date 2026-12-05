@@ -1,4 +1,11 @@
 
+Rotshillernde Augen
+Blonde Haare
+
+In verkleidung als Aya dunkle haare und graue augen.
+
+
+
 Sie hat ein Spiegelartefakt als Amulett
 
 Das Artefakt dämmt ihre Magie indirekt, da sie konstant magische Energie aufbraucht um sie vor den Effekten des Amuletts zu schützen.

@@ -64,6 +64,20 @@
             }
           },
           {
+            "id": "242c4ae33930095b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "conflict-files-obsidian-git.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "conflict-files-obsidian-git"
+            }
+          },
+          {
             "id": "c79912ee0b8d1179",
             "type": "leaf",
             "state": {
@@ -92,7 +106,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -243,10 +257,19 @@
       "bases:Neue Base erstellen": false
     }
   },
-  "active": "7d22f6a1845dd6da",
+  "active": "242c4ae33930095b",
   "lastOpenFiles": [
-    "Adventures/Die Exos Kampagne/PREP/STATBLOCKS/Gertrude, die Schattenmutter (CR 5).md",
     "Adventures/Die Exos Kampagne/PREP/STATBLOCKS/Hildegaart, die Herrin der Tiere (CR 5, mit Lair CR 6).md",
+    "conflict-files-obsidian-git.md",
+    "Adventures/Die Exos Kampagne/PREP/PREPLOG/prep 26-12-5.md",
+    "Adventures/Die Exos Kampagne/PREP/PREPLOG/prep 26-11-29.md",
+    "Adventures/Die Exos Kampagne/PREP/PREPLOG/log 26-12-5.md",
+    "Adventures/Die Exos Kampagne/PREP/ORTE/Zwergen Mine.md",
+    "Adventures/Die Exos Kampagne/PREP/NPCs/Herbert die Katze.md",
+    "Adventures/Die Exos Kampagne/NPCs/Corbeau/Unbenannt.md",
+    "Adventures/Die Exos Kampagne/Maps/IMG_1015.png",
+    "Adventures/Die Exos Kampagne/Maps/IMG_1014.png",
+    "Adventures/Die Exos Kampagne/PREP/STATBLOCKS/Gertrude, die Schattenmutter (CR 5).md",
     "Adventures/Die Exos Kampagne/NPCs/Havis/Prinzessin Cyrille.md",
     "Adventures/Die Exos Kampagne/PREP/STATBLOCKS/Portia, die Abtrünnige (CR 4, Verbündete).md",
     "Adventures/Die Exos Kampagne/PREP/PREPLOG/Die Hütte im Sumpf Kampf Encounter.md",
@@ -269,15 +292,8 @@
     "Adventures/Die Exos Kampagne/PREP/NPCs",
     "Adventures/Die Exos Kampagne/PREP",
     "Adventures/Die Exos Kampagne/Locations/Corbeau/Zeitstrang.md",
-    "Adventures/Die Exos Kampagne/Locations/Corbeau/Havis.md",
-    "Adventures/Die Exos Kampagne/Locations/Corbeau/Corbeau.md",
-    "Adventures/Die Exos Kampagne/Locations/Corbeau/Corbeau vor 20 Jahren.md",
-    "Adventures/Die Exos Kampagne/Locations/Corbeau/Corbeau vor 1020 Jahren.md",
-    "Adventures/Die Exos Kampagne/Locations/Corbeau/Corbeau vor 1 Jahr.md",
-    "Adventures/Die Exos Kampagne/Locations/Corbeau/Corbeau Umgebung.md",
     "Adventures/Die Exos Kampagne/Locations/Corbeau",
     "Adventures/Die Exos Kampagne/Locations",
-    "Adventures/Die Exos Kampagne/PCs/Altrik Human Fighter - Jann.md",
     "Pics/cb7c8615-f866-45a8-b007-883339deee5e.png",
     "Pics/aaaa0fa4-5773-4b9c-bd28-2ea872201dd5.png",
     "Pics/69db5409-413a-421a-927b-aabfc76e3854.png",
@@ -289,8 +305,6 @@
     "Adventures/Die Exos Kampagne/NPCs/Lazarus or Remaros",
     "Adventures/Die Exos Kampagne/Maps/Drawing 2026-01-13 13.24.15.excalidraw.svg",
     "Yllmagnalia/Exos/Exoskarte.excalidraw.svg",
-    "Yllmagnalia/Magnialia.excalidraw.svg",
-    "Adventures/Die Exos Kampagne/Maps/Elianos.svg",
     "Untitled.canvas"
   ]
 }

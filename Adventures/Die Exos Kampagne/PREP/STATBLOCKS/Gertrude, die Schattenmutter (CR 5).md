@@ -5,7 +5,7 @@ Gertrude ist der Nahkampf-Jagdhund des Zirkels. Sie hat zwei Züge pro Runde: In
 
 _Medium fey (hag), chaotic evil_
 
-**Armor Class** 16 (natural armor)
+**Armor Class** 15 (natural armor)
 
 **Hit Points** 119 (14d8 + 56)
 
@@ -39,7 +39,7 @@ _Medium fey (hag), chaotic evil_
 **Crone's Mark.** At the end of each of her turns, Gertrude can mark one creature she hit with Crone's Rush or Claws during that turn. The previous mark ends. While marked, the creature:
 
 - can't be hidden from Gertrude, and she always knows its location within 120 ft.;
-- takes an extra 3 (1d6) necrotic damage the first time each turn it is hit by her Claws;
+- takes an extra 3 (1d4) necrotic damage the first time each turn it is hit by her Claws;
 - regains only half the hit points from any healing.
 
 The mark ends if Gertrude dies, or if a creature uses its action to touch the marked creature and succeeds on a DC 15 Intelligence (Arcana) or Wisdom (Religion) check. _Remove curse_ also ends it.
@@ -56,7 +56,7 @@ The mark ends if Gertrude dies, or if a creature uses its action to touch the ma
 
 **Crone's Rush (once per round).** Gertrude moves up to her speed in a straight line. This movement ignores difficult terrain and doesn't provoke opportunity attacks, and she can move through the space of Medium or smaller creatures. Each creature whose space she enters for the first time must succeed on a DC 15 Dexterity saving throw or take 9 (2d4 + 4) slashing damage and be knocked prone. At the end of the movement, she can make one Claws attack against a creature within 5 ft. of her. That creature is the natural target for her mark.
 
-**Call of the Mothbear (1/Day).** Gertrude shrieks a call heard a mile away. At the start of the next round, the mothbear arrives from the darkness at the edge of the island, at least 20 ft. up, and rolls its own initiative. On its first turn it can use Crushing Dive with the hidden bonus. If Gertrude drops below half her hit points before using this action, she uses it immediately without spending an action.
+
 
 ### Bonus Actions
 

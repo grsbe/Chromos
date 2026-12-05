@@ -1,20 +1,44 @@
 
 ## Minis
-3 Hags
-Reh, Affe, 2 Wölfe, wildschwein, 6 kleintiere
-2 tiger
+3 Hags c
+katze/badger, Affe, 
+2 Wölfe, 
+wildschwein, 
+6 kleintiere
+2 tiger c
 
-Mottenbär
+Mottenbär c
 
 2 kinder
-1 scrying auge
+1 scrying auge c
 
-Miguel
-Cyrille
+Miguel c
+Cyrille c
 
 
 Cauldron
 Küche
+
+
+REWACTIONEN
+
+|Who|Reaction|Trigger|Effect|Limit|
+|---|---|---|---|---|
+|**Gertrude**|Hunter's Spite|Her marked target ends its move farther from her|She moves half her speed toward it without provoking opportunity attacks, then makes 1 claw attack if she's adjacent|1 reaction per round, even though she takes 2 turns|
+|**Hildegaart**|Little Defenders|She is hit by an attack|A critter takes the hit instead, so she takes no damage|6 critters. An area effect dealing 10+ damage on her space kills 1d3 of them|
+|**Mothbear**|Panic Flutter|It is hit by a melee attack|The attacker makes a DC 15 Str save or is pushed 10 ft|1 per round|
+|**Portia** (ally)|Mirror Double|An enemy within 60 ft attacks one of her allies|That attack has disadvantage|1 per round|
+|**Portia** (ally)|Into the Veil|She is hit by an attack|The attack misses and she returns at the start of her next turn|1/day, and it shares her one reaction with Mirror Double|
+|**Fire mage** (ally)|_Shield_|He is hit by an attack|+5 AC until his next turn|3/day|
+|**Everyone**|Opportunity attack|An enemy leaves their reach|One melee attack|Uses their reaction|
+
+**Things that use up or block reactions:**
+
+- **Command the Wild:** When Hildegaart orders a beast to attack, that beast spends its reaction, so it can't make an opportunity attack until its next turn.
+- **Hag's Bane (Portia):** The cursed creature can't take reactions. On Gertrude that shuts off Hunter's Spite, and on Hildegaart it shuts off Little Defenders, which makes it the strongest target choice. Both hags have advantage on the save, though.
+- **Light Fixation:** If sudden bright light appears within 60 ft of the mothbear and it fails a DC 13 Wis save, it loses its reactions until the end of its next turn. That turns off Panic Flutter.
+- **Moves that don't provoke opportunity attacks:** Gertrude's Crone's Rush and Shadow Stride, and the mothbear's Vanish into the Gloom.
+
 
 
 Ende des Fights: 
