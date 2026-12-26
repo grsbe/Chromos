@@ -8,35 +8,21 @@
         "type": "tabs",
         "children": [
           {
-            "id": "284d821086c3c78e",
+            "id": "096dbdbed97371b6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Adventures/Die Exos Kampagne/PREP/PREPLOG/prep 26-12-5.md",
+                "file": "Adventures/Die Exos Kampagne/PREP/PREPLOG/prep 26-12-29.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "prep 26-12-5"
+              "title": "prep 26-12-29"
             }
           },
           {
-            "id": "8cc3b3229e3d8547",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Adventures/Die Exos Kampagne/NPCs/Corbeau/Gezeitenrufer.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Gezeitenrufer"
-            }
-          },
-          {
-            "id": "7965dbaa23147be6",
+            "id": "2c6ea2227e387ff7",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -50,35 +36,20 @@
             }
           },
           {
-            "id": "14d393750ecf128c",
+            "id": "9aca78b7f4175894",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Adventures/Die Exos Kampagne/PREP/PREPLOG/log 26-12-5.md",
+                "file": "Adventures/Die Exos Kampagne/PREP/ORTE/Alfenkatakomben im Düsterwald.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "log 26-12-5"
-            }
-          },
-          {
-            "id": "97749e8eb9ca9ae8",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Adventures/Die Exos Kampagne/NPCs/Corbeau/Corbeau NPCs.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Corbeau NPCs"
+              "title": "Alfenkatakomben im Düsterwald"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -137,7 +108,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 354.5
+    "width": 450.8333435058594
   },
   "right": {
     "id": "5974fc7ffe9d18dc",
@@ -217,8 +188,6 @@
     "hiddenItems": {
       "obsidian-git:Open Git source control": false,
       "obsidian-excalidraw-plugin:New drawing": false,
-      "table-editor-obsidian:Advanced Tables Toolbar": false,
-      "obsidian-leaflet-plugin:Open Leaflet Map": false,
       "webpage-html-export:Export as HTML": false,
       "switcher:Schnellauswahl öffnen": false,
       "graph:Graph-Ansicht öffnen": false,
@@ -226,46 +195,50 @@
       "daily-notes:Heutige Notiz öffnen": false,
       "templates:Vorlage einfügen": false,
       "command-palette:Befehlspalette öffnen": false,
-      "bases:Neue Base erstellen": false
+      "bases:Neue Base erstellen": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "obsidian-leaflet-plugin:Open Leaflet Map": false
     }
   },
-  "active": "14d393750ecf128c",
+  "active": "096dbdbed97371b6",
   "lastOpenFiles": [
-    "Adventures/Die Exos Kampagne/PREP/PREPLOG/prep 26-11-29.md",
-    "Adventures/Die Exos Kampagne/PREP/PREPLOG/prep 26-12-5.md",
-    "Adventures/Die Exos Kampagne/NPCs/Corbeau/Gezeitenrufer.md",
-    "Adventures/Die Exos Kampagne/Abenteuerstränge/Abenteuer 3b.1 Random Bullshit go.md",
-    "Adventures/Die Exos Kampagne/Abenteuerstränge/Abenteuer 3c - Infiltatrion der Sahuaguin, Bekämpfung der Basis.md",
-    "Adventures/Die Exos Kampagne/Abenteuerstränge/Abenteuer 4a - Das Dreadwood.md",
+    "Adventures/Die Exos Kampagne/PREP/PREPLOG/Unbenannt.md",
+    "Adventures/Die Exos Kampagne/PREP/PREPLOG/prep 26-12-29.md",
     "Adventures/Die Exos Kampagne/PREP/PREPLOG/log 26-12-5.md",
+    "Adventures/Die Exos Kampagne/PREP/PREPLOG/prep 26-12-5.md",
+    "Adventures/Die Exos Kampagne/PCs/Nymeria Mensch Monk - Leni.md",
+    "Adventures/Die Exos Kampagne/PREP/PREPLOG/prep 26-11-29.md",
+    "Adventures/Die Exos Kampagne/PREP/ORTE/Zwergen Mine.md",
+    "Adventures/Die Exos Kampagne/Artefakte Overview.md",
+    "Adventures/Die Exos Kampagne/Anschließende Abenteuer.md",
+    "Adventures/Die Exos Kampagne/Encounter Ideen.md",
+    "Adventures/Enemy Statblocks/Jeff.md",
+    "Adventures/Die Exos Kampagne/Abenteuerstränge/Prep Campaign.md",
+    "Adventures/Die Exos Kampagne/Abenteuerstränge/Prep Session.md",
+    "Adventures/Die Exos Kampagne/NPCs/Lazarus or Remaros/Mirador.md",
+    "Adventures/Die Exos Kampagne/NPCs/Lazarus or Remaros/Lazaros selbst.md",
+    "Adventures/Die Exos Kampagne/NPCs/Havis/Prinz Elliander.md",
+    "Adventures/Die Exos Kampagne/Factions.md",
+    "Adventures/Die Exos Kampagne/NPCs/Corbeau/Unbenannt.md",
+    "Adventures/Die Exos Kampagne/Unterwassertempel.md",
+    "Adventures/Die Exos Kampagne/Ideen.md",
+    "Adventures/Die Exos Kampagne/PREP/NPCs/Allie.md",
     "Adventures/Die Exos Kampagne/NPCs/Corbeau/Corbeau NPCs.md",
     "Adventures/Die Exos Kampagne/NPCs/Corbeau/Council NPCs.md",
-    "Adventures/Die Exos Kampagne/Abenteuerstränge/Abenteuer XX - Badehaus.md",
-    "Adventures/Items/Magische Items to give to the Party.md",
-    "Adventures/Items/Useless magical spells.md",
-    "Adventures/Items/Tables.md",
-    "Adventures/Die Exos Kampagne/Artefakte Overview.md",
-    "Adventures/Die Exos Kampagne/PREP/PREPLOG/Die Hütte im Sumpf Kampf Encounter.md",
-    "Adventures/Die Exos Kampagne/PREP/NPCs/Miguel.md",
-    "Adventures/Die Exos Kampagne/PCs/Nymeria Mensch Monk - Leni.md",
-    "Yllmagnalia/Phantheon/Das alte Pantheon.md",
-    "Yllmagnalia/Phantheon/Die neuen Götter.md",
-    "Adventures/Die Exos Kampagne/PREP/STATBLOCKS/Mottenbär.md",
-    "Adventures/Die Exos Kampagne/PREP/STATBLOCKS/Hildegaart, die Herrin der Tiere (CR 5, mit Lair CR 6).md",
-    "Adventures/Die Exos Kampagne/PREP/STATBLOCKS/Portia, die Abtrünnige (CR 4, Verbündete).md",
-    "Adventures/Die Exos Kampagne/NPCs/Havis/Prinzessin Cyrille.md",
-    "Adventures/Die Exos Kampagne/PREP/STATBLOCKS/Gertrude, die Schattenmutter (CR 5).md",
-    "conflict-files-obsidian-git.md",
-    "Adventures/Die Exos Kampagne/PREP/ORTE/Zwergen Mine.md",
-    "Adventures/Die Exos Kampagne/Maps/IMG_1015.png",
+    "Adventures/Die Exos Kampagne/Abenteuerstränge/Abenteuer 2b - Das Wunschfest.md",
+    "Adventures/Die Exos Kampagne/Abenteuerstränge/Abenteuer 3a - Die gruselige Hütte.md",
+    "Adventures/Die Exos Kampagne/Abenteuerstränge/Abenteuer 2 - Das Gezeitengedenkfest.md",
+    "Adventures/Die Exos Kampagne/Maps/Elianos.svg",
+    "Adventures/Die Exos Kampagne/Maps/Drawing 2026-01-13 13.24.15.excalidraw.svg",
     "Adventures/Die Exos Kampagne/Maps/IMG_1014.png",
+    "Adventures/Die Exos Kampagne/Maps/IMG_1015.png",
     "Adventures/Die Exos Kampagne/PREP/STATBLOCKS",
+    "Adventures/Die Exos Kampagne/PREP/NPCs",
     "Adventures/Die Exos Kampagne/PREP/PREPLOG",
     "Adventures/Die Exos Kampagne/PREP/ORTE",
-    "Adventures/Die Exos Kampagne/PREP/NPCs",
     "Adventures/Die Exos Kampagne/PREP",
-    "Adventures/Die Exos Kampagne/Locations/Corbeau",
     "Adventures/Die Exos Kampagne/Locations",
+    "Unbenannt",
     "Pics/cb7c8615-f866-45a8-b007-883339deee5e.png",
     "Pics/aaaa0fa4-5773-4b9c-bd28-2ea872201dd5.png",
     "Pics/69db5409-413a-421a-927b-aabfc76e3854.png",
@@ -275,8 +248,6 @@
     "009-02-01-chapter-2.webp",
     "Adventures/Die Exos Kampagne/NPCs/Corbeau vor 1000 Jahren",
     "Adventures/Die Exos Kampagne/NPCs/Lazarus or Remaros",
-    "Adventures/Die Exos Kampagne/Maps/Drawing 2026-01-13 13.24.15.excalidraw.svg",
-    "Yllmagnalia/Exos/Exoskarte.excalidraw.svg",
     "Untitled.canvas"
   ]
 }
