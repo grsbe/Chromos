@@ -45,3 +45,7 @@ Elliander schickt einen Trupp in den Wald los
 ### Allie
 Hat die Shard bei sich gebunkert
 War im Nebenraum beschäftigt, hat sich mit Illusion versteckt und so getan als ob sie arbeitet
+Hat einen Briefbeschwerer der Major Image castet
+Sie selber castet Haste auf sich.
+Sie hat die shard berührt und die Vision bekommen.
+Sie hat die shard im Haus versteckt.
