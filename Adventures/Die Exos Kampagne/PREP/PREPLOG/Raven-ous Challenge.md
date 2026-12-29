@@ -16,7 +16,7 @@ Lösung: Euphorie
 
 3, 6, 4, 7, 2, 1, 5, 8
 
-3 Dein Herz schlägt die Trommel, die Welt wird zu klein,  
+x3 Dein Herz schlägt die Trommel, die Welt wird zu klein,  
 6 -und Zweifel und Schwere, sie ziehen vorbei.  
 4 -du willst sie umarmen und jubeln und schrei'n.  
 7 Doch halt mich nicht fest, denn ich bleibe nicht lang.  
