@@ -66,10 +66,12 @@ Honest Mirror - Ein kompliment
 Linke Magische Socke (summt nahe rechter socken) - Eine rechte Socke
 Snack Kompass - Snacks
 Bottled Applaus, cringy lang - Ein Witz oder Performance
-Ein Käfig mit einem kleinen Mann drin - euer versprechen gut auf ihn aufzupassen und ihn nicht rauszulassen
+
 Borrowed door - Ein Schlüssel, ein wichtiger
-Ring of Animal Talking (lässt einen miauen) - Ein überzeugendes Tier geräusch
+x Ring of Animal Talking (lässt einen miauen) - Ein überzeugendes Tier geräusch
 Ein Zettel mit einem Poem - Irgendetwas deepes
+
+Ein Käfig mit einem kleinen Mann drin - euer versprechen gut auf ihn aufzupassen und ihn nicht rauszulassen
 
 P 5 Stage Audition
 Riesiges Auditorium mit Raben auf Stühlen, Man kommt auf der Bühne raus
