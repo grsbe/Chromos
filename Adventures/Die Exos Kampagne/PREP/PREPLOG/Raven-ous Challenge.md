@@ -17,13 +17,13 @@ Lösung: Euphorie
 3, 6, 4, 7, 2, 1, 5, 8
 
 1  x3 Dein Herz schlägt die Trommel, die Welt wird zu klein,  
-2  6 -und Zweifel und Schwere, sie ziehen vorbei.  
+2   8 -Wer bin ich, der Seele berauschender Klang?
 3  4 -du willst sie umarmen und jubeln und schrei'n.  
 4  7 Doch halt mich nicht fest, denn ich bleibe nicht lang.  
 5  2 -ich hebe dich höher, als Fliegen es kann.  
 6  1 Ich komme wie Sturm und ich frage nicht an,  
 7  5 Ich sprühe wie Funken, ich mache dich frei,  
-8  8 -Wer bin ich, der Seele berauschender Klang?
+8  6 -und Zweifel und Schwere, sie ziehen vorbei. 
 
 
 ---
